@@ -1,0 +1,17 @@
+name = "cf-ai-task-coach-workflows"
+main = "src/workflow.ts"
+compatibility_date = "2025-01-15"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[[workflows]]
+binding = "PLAN_WORKFLOW"
+name = "cf-ai-task-coach-plan-workflow"
+class_name = "PlanWorkflow"
+
+[[durable_objects.bindings]]
+name = "MEMORY_AGENT"
+class_name = "MemoryAgentDO"
+script_name = "cf-ai-task-coach-api"

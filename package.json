@@ -1,0 +1,19 @@
+{
+  "name": "cf_ai_task_coach",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "workers/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:api": "npm --workspace workers/api run dev",
+    "dev:workflows": "npm --workspace workers/workflows run dev",
+    "deploy:all": "npm --workspace workers/api run deploy && npm --workspace apps/web run deploy"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "wrangler": "^4.16.0"
+  }
+}

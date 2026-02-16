@@ -1,0 +1,15 @@
+name = "cf-ai-task-coach-agent"
+main = "src/agent.ts"
+compatibility_date = "2025-01-15"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "MEMORY_AGENT"
+class_name = "MemoryAgentDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["MemoryAgentDO"]
